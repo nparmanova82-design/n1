@@ -1,24 +1,14 @@
-from aiogram import F, Dispatcher 
-from aiogram.types import Message 
-from aiogram.fsm.storage.memory import MemoryStorage
 import asyncio
+from aiogram import Bot, Dispatcher
 
-
-from handlers.start import router as start_router
-
-
+TOKEN = "8589464128:AAF-2avhKm8o6s-rlBIvp3nS95oiv_cWeLw"
 
 async def main():
-    TOKEN="8589464128:AAF-2avhKm8o6s-rlBIvp3nS95oiv_cWeLw"
-    bot=Bot(token=TOKEN)
-    dp=Dispatcher(storage=MemoryStorage())
-
-    dp.include_router(start_router)
-
+    bot = Bot(token=TOKEN)      
+    dp = Dispatcher()
 
     print("Bot is starting...")
-    await dp.start_polling(Bot)
-    
+    await dp.start_polling(bot)  
 
-if __name__=="__main__":
+if __name__ == "__main__":
     asyncio.run(main())

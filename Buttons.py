@@ -15,4 +15,4 @@ def item_control_kb(item_id):
     keyboard = InlineKeyboardMarkup()
     btn_done = InlineKeyboardButton(" Sotib olindi!", callback_data=f"buy_{item_id}")
     keyboard.add(btn_done)
-    return keyboard
+    return keyboard      

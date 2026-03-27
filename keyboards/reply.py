@@ -4,7 +4,7 @@ def start():
     return ReplyKeyboardMarkup(
         keyboard=[
             [
-                [KeyboardButton(text='Nma gap')],
+                [KeyboardButton(text='Kley')],
             ]
         ],resize_keyboard=True
     )
